@@ -1,0 +1,12 @@
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/bin/Debug/net9.0/Contracts.deps.json
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/bin/Debug/net9.0/Contracts.dll
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/bin/Debug/net9.0/Contracts.pdb
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.AssemblyInfoInputs.cache
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.AssemblyInfo.cs
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.csproj.CoreCompileInputs.cache
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.sourcelink.json
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.dll
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/refint/Contracts.dll
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/Contracts.pdb
+/home/banele/Documents/projects/flash-sale-platform/services/Contracts/obj/Debug/net9.0/ref/Contracts.dll

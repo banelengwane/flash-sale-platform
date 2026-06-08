@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # 1. Message Broker Infrastructure
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"   # AMQP messaging port
+      - "15672:15672" # RabbitMQ Management Dashboard
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+
+  # 2. Database Infrastructure
+  catalog-db:
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: your_secure_password
+      POSTGRES_DB: catalog_db
+    ports:
+      - "5433:5432" # Mapped to 5433 to avoid local port conflicts
+
+  # 3. Catalog Microservice
+  catalog.api:
+    image: flashsale/catalog-api
+    build:
+      context: ./services
+      dockerfile: Catalog.Api/Dockerfile
+    ports:
+      - "5001:8080"
+    depends_on:
+      - rabbitmq
+      - catalog-db
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=catalog-db;Database=catalog_db;Username=postgres;Password=your_secure_password
+
+  # 4. Ordering Microservice
+  ordering.api:
+    image: flashsale/ordering-api
+    build:
+      context: ./services
+      dockerfile: Ordering.Api/Dockerfile
+    ports:
+      - "5002:8080"
+    depends_on:
+      - rabbitmq
